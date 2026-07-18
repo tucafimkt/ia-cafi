@@ -1,0 +1,6 @@
+{
+  "name": "CAFI Insurance Intelligence",
+  "description": "Plataforma inteligente de gestión de renovaciones de seguros y campañas automatizadas para CAFI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
